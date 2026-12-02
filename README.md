@@ -128,4 +128,4 @@ every push.
 Code is released under the [MIT License](LICENSE). Electricity data comes from
 [OpenElectricity](https://openelectricity.org.au/) under CC BY 4.0.
 
-Authors: Aditya Moon and Pranjal Desai.
+Authors: Aditya Moon, Pranjal Desai and Kishan Kathare.
